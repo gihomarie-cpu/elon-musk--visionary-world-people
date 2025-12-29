@@ -1,0 +1,102 @@
+body{
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    background-color: black;
+    margin: auto;
+    padding-left: 10%;
+    padding-bottom: 10%;
+    padding-right: 0%;
+    width: 80vw;
+    height: auto;
+}    
+
+.navlist {
+    background-color:black;
+    border-radius: 2px;
+    width: 100vh;
+    height: 5vh;
+    display: flex;
+    justify-content: center;
+    font-size: large;
+    gap: 30px;
+    list-style: none;
+    padding-top: 30px;  
+}
+.navlist a{
+    text-decoration-line: none;
+    
+}
+h1{
+    color: rgb(68, 72, 62);
+    text-decoration: none;
+    text-shadow: 2px 1px 1px;
+}
+.intro{
+    background-color: rgb(129, 155, 104);
+    text-align: center;
+    border-radius: 3px;
+    font-weight: 200;
+    font-size: 18px;
+    font-style: oblique;
+    animation: mySlide;
+    animation-timing-function: ease-in;
+    animation-duration: 10s;
+    animation-delay: 5s;
+    animation-iteration-count: 2;
+    animation-play-state: running;
+}
+@keyframes mySlide{
+    from{margin-left: 100%;}
+    to{margin-left: 0;}
+    }
+    section:target{
+        background-color: rgb(120, 104, 104);
+    }
+    
+
+
+.intro img{
+    min-width: min-content;
+    max-width: fit-content;
+    border-radius: 50%  / 30%;
+    
+}
+h2{
+    color: rgb(33, 54, 13);
+    text-transform: capitalize;
+}
+p,q,ul,dl,caption{
+    color: aliceblue;
+    font-size: 1.2em;
+}
+a:hover{
+    background-color: burlywood;
+    text-decoration: underline;
+
+}
+a:visited{
+    background-color: aliceblue;
+    font-style: italic;
+}
+a:active{
+color: yellowgreen;
+background-color: blue;
+}
+.data-table{
+    width: 50%;
+    border-collapse: collapse;
+    border-width: 12px;
+    text-align: left;
+    
+}
+.data-table th, .data-table td{
+    border: 1px solid white;
+    
+
+}
+.data-table th{
+    color: burlywood;
+    font-weight: bold;
+}
+#caption{
+    margin-bottom: 10px;
+}
